@@ -1,8 +1,8 @@
 {
-  "version": "1.7.10",
-  "notes": "1. 修复「下载并安装」按钮：软件现在会跟随下载跳转，不再只拿到空文件\n2. 安装完成后自动重启应用\n3. 下载不完整时会明确报错，不再静默失败",
-  "url": "https://aka.doubaocdn.com/s/jYQnK9IVzl",
-  "size": 2231596,
-  "sha256": "3e65f264b0b4c45d80aef32f58ef2704a91caade892b0a8713cf350f048eaefb",
+  "version": "1.7.11",
+  "notes": "1. 自动更新源不再开放给用户填写，统一由官方源自动检查\n2. 修复「下载并安装」：下载会正确跟随跳转并完整下载完成\n3. 下载不完整时明确报错，不再静默失败",
+  "url": "https://aka.doubaocdn.com/s/fJ0qdqdLG4",
+  "size": 2231310,
+  "sha256": "7cf98679fa212b060998696cd4275dc7bbb356cf936cd93cd23c631f4031ba40",
   "published": "2026-12-22"
 }
