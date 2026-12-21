@@ -1,8 +1,8 @@
 {
   "version": "1.7.9",
-  "notes": "1. 免费额度每天自动更新，无需手动刷新\n2. 更新改为从 GitHub 自动检查\n3. Mac 与 Windows 界面完全一致，仅通知形态不同",
-  "url": "https://aka.doubaocdn.com/s/GRjnVrdoU7",
-  "size": 36736512,
-  "sha256": "d58a17a4bc073518e7e1707e67f9385b61969e9b89e52f2ef523256cefe6af6b",
+  "notes": "1. 免费额度每天自动更新，无需手动刷新\n2. 自动更新改为从 GitHub 自动检查（Release → 清单双重候选）\n3. Mac 与 Windows 界面完全一致，仅通知形态不同",
+  "url": "https://aka.doubaocdn.com/s/EZjM2V1Fo4",
+  "size": 36737024,
+  "sha256": "1c0c19ddd8a7fd60ac2f01cfeaa264259819856784d155bf0a63790c9195a56f",
   "published": "2026-12-22"
 }
