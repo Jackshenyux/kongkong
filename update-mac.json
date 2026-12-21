@@ -1,8 +1,8 @@
 {
-  "version": "1.7.14",
-  "notes": "1. 快递/外卖/比价都能直接在对话里完成，模型自动识别，不用手动选功能\n2. 比价给出各平台券后参考价，并确认你在哪个平台下单\n3. 模型默认自动切换，特殊情况可手动指定\n4. 界面不再出现「已自动调用XX能力」提示",
-  "url": "https://aka.doubaocdn.com/s/PhihTzCWtC",
-  "size": 2233493,
-  "sha256": "7b7d4d476a4accc05557c6ede2fdad38c9400bfb26ee52a29960f7d222022648",
+  "version": "1.7.15",
+  "notes": "1. Mac 端自带免费模型网关（Our Free Model），开机自动启动，不再报 18900 连不上\n2. 免费通道掉线时自动切到其它可用模型，不打断对话\n3. 免费模型清单换成实测可用的 channels（推荐组 / OpenRouter / Kilo / 方舟）",
+  "url": "https://aka.doubaocdn.com/s/593CzO8UUF",
+  "size": 2234282,
+  "sha256": "f318de2800c84dac7f0dced4932635e7f37393607d0d04d78ac4703b65af3f05",
   "published": "2026-12-22"
 }
