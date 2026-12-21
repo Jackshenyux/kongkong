@@ -1,8 +1,8 @@
 {
-  "version": "1.7.9",
-  "notes": "1. 免费额度每天自动更新，无需手动刷新\n2. 自动更新改为从 GitHub 自动检查（Release → 清单双重候选）\n3. Mac 与 Windows 界面完全一致，仅通知形态不同",
-  "url": "https://aka.doubaocdn.com/s/EZjM2V1Fo4",
+  "version": "1.7.10",
+  "notes": "1. 修复「下载并安装」按钮：以前下载跳转只存下一个空文件，现在会正确跟跳转并完整下载\n2. 下载不完整（小于4KB）时直接报错，不再静默失败\n3. 静默安装完成后 12 秒自动重启应用",
+  "url": "https://aka.doubaocdn.com/s/t6aNDh8y5c",
   "size": 36737024,
-  "sha256": "1c0c19ddd8a7fd60ac2f01cfeaa264259819856784d155bf0a63790c9195a56f",
+  "sha256": "3473a6a42a47db7e0d340e08a389f29373be3082bb82f361c58752052a326929",
   "published": "2026-12-22"
 }
