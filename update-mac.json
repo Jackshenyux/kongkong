@@ -1,8 +1,8 @@
 {
-  "version": "1.7.8",
-  "notes": "1. 免费额度每天自动更新\n2. 更新改为从 GitHub 自动检查\n3. 界面双端统一",
-  "url": "https://github.com/Jackshenyux/kongkong/releases/latest/download/kongkong-mac.dmg",
-  "size": 0,
-  "sha256": "",
+  "version": "1.7.9",
+  "notes": "1. 免费额度每天自动更新，无需手动刷新\n2. 更新改为从 GitHub 自动检查\n3. Mac 与 Windows 界面完全一致，仅通知形态不同",
+  "url": "https://aka.doubaocdn.com/s/xBZOOVWrWT",
+  "size": 2235409,
+  "sha256": "aed9e637ee84653a997dcba96f431aaa7b56b605834703c6c70056597f653e20",
   "published": "2026-12-22"
 }
