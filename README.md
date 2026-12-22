@@ -7,7 +7,7 @@ A desktop assistant for people who work all day — chat, get things done, order
 <p>
   <img alt="platform" src="https://img.shields.io/badge/macOS-Apple%20Silicon-000?logo=apple&logoColor=white">
   <img alt="platform" src="https://img.shields.io/badge/Windows-10%2F11-0078D4?logo=windows&logoColor=white">
-  <img alt="version" src="https://img.shields.io/badge/version-1.7.20-6C5CE7">
+  <img alt="version" src="https://img.shields.io/badge/version-1.7.21-6C5CE7">
 </p>
 
 ---
@@ -30,10 +30,10 @@ A desktop assistant for people who work all day — chat, get things done, order
 
 ### 下载
 
-当前版本 **v1.7.20**（2026-12-22）。装完打开就能用，不用注册。
+当前版本 **v1.7.21**（2026-12-22）。装完打开就能用，不用注册。
 
-- **macOS（Apple Silicon）**：[kongkong-mac.dmg](https://aka.doubaocdn.com/s/sJW5jEyMaY) · 2.1 MB
-- **Windows 10 / 11（64 位）**：[kongkong-win.exe](https://aka.doubaocdn.com/s/lOcKWhhAQW) · 35 MB
+- **macOS（Apple Silicon）**：[kongkong-mac.dmg](https://aka.doubaocdn.com/s/bJ3CBs7GMx) · 2.1 MB
+- **Windows 10 / 11（64 位）**：[kongkong-win.exe](https://aka.doubaocdn.com/s/16SZVOTfrU) · 35 MB
 
 Mac 第一次打开如果提示「无法验证开发者」，右键软件图标 → 打开即可。
 
@@ -72,10 +72,10 @@ Mac 第一次打开如果提示「无法验证开发者」，右键软件图标 
 
 ### Download
 
-Current version **v1.7.20** (2026-12-22).
+Current version **v1.7.21** (2026-12-22).
 
-- **macOS (Apple Silicon)**: [kongkong-mac.dmg](https://aka.doubaocdn.com/s/sJW5jEyMaY) · 2.1 MB
-- **Windows 10 / 11 (x64)**: [kongkong-win.exe](https://aka.doubaocdn.com/s/lOcKWhhAQW) · 35 MB
+- **macOS (Apple Silicon)**: [kongkong-mac.dmg](https://aka.doubaocdn.com/s/bJ3CBs7GMx) · 2.1 MB
+- **Windows 10 / 11 (x64)**: [kongkong-win.exe](https://aka.doubaocdn.com/s/16SZVOTfrU) · 35 MB
 
 On first launch macOS may warn about an unidentified developer — right-click the app icon and choose Open.
 
