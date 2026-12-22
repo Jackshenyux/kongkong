@@ -1,8 +1,8 @@
 {
-  "version": "1.7.18",
-  "notes": "1. 修掉点「下载并安装」报「不支持的类型 .bin」：下载的文件名现在按系统正确识别为 .dmg / .exe\n2. Mac 端下载完自动安装并重新打开，不用再手动拖进应用程序\n3. 保留 1.7.17 的意见反馈、单号查快递、多源取最高版本更新检查",
-  "url": "https://aka.doubaocdn.com/s/irYxyi9RxU",
-  "size": 2238050,
-  "sha256": "ca6ecf32b3a06bf546c0ebe7407275010929d51c5124873e38b6d943c92bd83b",
+  "version": "1.7.19",
+  "notes": "更新下载新增进度条，能看到百分比和已下载大小；检查更新优先走清单 CDN 直链。",
+  "url": "https://aka.doubaocdn.com/s/WB11S0MrVS",
+  "size": 2226310,
+  "sha256": "73c3f2e4c1f39ffab56c837558f0e02d41fc504c6521e4e0e7d71ad82c043413",
   "published": "2026-12-22"
 }
