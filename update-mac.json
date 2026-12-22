@@ -1,8 +1,8 @@
 {
-  "version": "1.7.15",
-  "notes": "1. Mac 端自带免费模型网关（Our Free Model），开机自动启动，不再报 18900 连不上\n2. 免费通道掉线时自动切到其它可用模型，不打断对话\n3. 免费模型清单换成实测可用的 channels（推荐组 / OpenRouter / Kilo / 方舟）",
-  "url": "https://aka.doubaocdn.com/s/593CzO8UUF",
-  "size": 2234282,
-  "sha256": "f318de2800c84dac7f0dced4932635e7f37393607d0d04d78ac4703b65af3f05",
+  "version": "1.7.17",
+  "notes": "1. 设置里新增「意见反馈」，填完点发送会生成一封邮件，发到作者邮箱\n2. 查快递只要填单号，快递公司自动识别，不用再填手机号\n3. 自动更新改为在多个源里取最高版本，避免被缓存里的旧版本骗成「已是最新」\n4. 修掉旧版后台服务抢占 8765 端口导致更新和模型都用不了的问题",
+  "url": "https://aka.doubaocdn.com/s/8HqNEpm1mT",
+  "size": 2234871,
+  "sha256": "c730bd52e4ba13faaa7ec5c2ff84b741b01520fa591bdd1219e6662bde315853",
   "published": "2026-12-22"
 }
