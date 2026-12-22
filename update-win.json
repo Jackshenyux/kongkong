@@ -1,8 +1,8 @@
 {
-  "version": "1.7.21",
-  "notes": "本次：双端同步已上线（同一个 WiFi 里一台生成 6 位配对码，另一台输入即可互通对话与设置，不用账号）；补上下载进度条，能看百分比和已下载大小；保留自动安装、单号查快递和意见反馈。",
-  "url": "https://aka.doubaocdn.com/s/16SZVOTfrU",
+  "version": "1.7.22",
+  "notes": "1. 免费模型通道没启动、或没有可用云端模型时，自动回退到本机 Ollama 本地模型，不再报 502 2. 意见反馈不会点了没反应：能弹邮件就弹，弹不出就把内容复制好并显示作者邮箱 3. 保留双端同步、下载进度条",
+  "url": "https://aka.doubaocdn.com/s/VDigE9NAZn",
   "size": 36750336,
-  "sha256": "3a5fa86a3373f2ad90bebf1429f33e3abfa74a1adbea671188a1c147dadfc0b9",
+  "sha256": "346cd092784f16a9424cdd3b5a67af65f9c6105cb3c945a6d7802a8ed9887881",
   "published": "2026-12-22"
 }
