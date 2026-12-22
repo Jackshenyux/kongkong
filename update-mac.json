@@ -1,8 +1,8 @@
 {
-  "version": "1.7.20",
-  "notes": "新增「双端同步」：Mac 和 Windows 连同一个 WiFi，一台在设置里点「生成配对码」，另一台输入这 6 位数字，两边的对话记录、主题、模型设置就会自动互通，每十几秒同步一次；不需要注册账号。同时保留 1.7.19 的下载进度条和清单优先更新检查。",
-  "url": "https://aka.doubaocdn.com/s/sJW5jEyMaY",
-  "size": 2231910,
-  "sha256": "a30297f9a4adf1e97222447d8397049fff3c14a5d00872eec6017b096a4be85b",
+  "version": "1.7.21",
+  "notes": "本次：双端同步已上线（同一 WiFi 生成 6 位配对码，另一端输入即可互通对话与设置，不用账号）；Windows 端补上下载进度条，能看百分比和已下载大小。macOS 端已是 1.7.20 功能。",
+  "url": "https://aka.doubaocdn.com/s/bJ3CBs7GMx",
+  "size": 2231900,
+  "sha256": "e44ffff839ef0da8f9790134d146b551f3557449bce161240a3146cce02858f8",
   "published": "2026-12-22"
 }
